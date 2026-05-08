@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-core
+langchain-nvidia-ai-endpoints
+python-dotenv
+jupyter
